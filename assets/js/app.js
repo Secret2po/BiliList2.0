@@ -5288,7 +5288,7 @@
       .catch(function () { return false; });
   }
 
-  var APP_URL = 'https://secret2po.github.io/BiliList/';
+  var APP_URL = 'https://secret2po.github.io/BiliList2.0/';
   function redirectTo() {
     /* Always use the real deployed URL. Deriving it from the current page
        used to produce bare secret2po.github.io (a 404) when someone opened
@@ -6157,7 +6157,7 @@
 
       connectBtn.addEventListener('click', function () {
         var hint = $('#connect-hint');
-        var projectUrl = S.url || 'https://xsjwhwrnseevlntxwjeg.supabase.co';
+        var projectUrl = S.url || 'https://kjyrjvrkdgmedcieoqnb.supabase.co';
         var k = ($('#connect-key').value || '').trim();
 
         hint.className = 'connect-hint';
@@ -6181,7 +6181,7 @@
           if (!ok) {
             connectBtn.disabled = false;
             connectBtn.textContent = 'Connect';
-            hint.textContent = 'Supabase rejected that key. Make sure it belongs to project xsjwhwrnseevlntxwjeg and is the publishable / anon key.';
+            hint.textContent = 'Supabase rejected that key. Make sure it belongs to project kjyrjvrkdgmedcieoqnb and is the publishable / anon key.';
             hint.className = 'connect-hint is-error';
             return;
           }

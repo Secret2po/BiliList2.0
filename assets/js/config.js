@@ -12,8 +12,8 @@
    ========================================================================== */
 
 window.BILILIST_CONFIG = {
-  supabaseUrl: 'https://xsjwhwrnseevlntxwjeg.supabase.co',
-  supabaseAnonKey: 'sb_publishable_JmA7W3FNfRSOaDvrl45qWg_7m7kn7JR',
+  supabaseUrl: 'https://kjyrjvrkdgmedcieoqnb.supabase.co',
+  supabaseAnonKey: 'sb_publishable_b4Itmo9LaDijxDFn7H55hA_Ys7Js_DJ',
 
   /* Public web client ID from Google Cloud. Google Identity Services uses it
      in the browser; it is not a secret. It must match the Client ID saved in

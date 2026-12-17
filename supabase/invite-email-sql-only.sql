@@ -68,7 +68,7 @@ begin
   select name into v_ws from public.workspaces where id = p_invite.workspace_id;
   select full_name into v_inviter from public.profiles where id = p_invite.invited_by;
 
-  v_link := 'https://secret2po.github.io/BiliList/?invite=' || p_invite.token || '#/dashboard';
+  v_link := 'https://secret2po.github.io/BiliList2.0/?invite=' || p_invite.token || '#/dashboard';
 
   v_html :=
     '<!doctype html><html lang="en"><head><meta charset="utf-8">' ||
